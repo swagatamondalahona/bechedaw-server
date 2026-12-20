@@ -96,8 +96,9 @@ export function getAuth() {
       },
     },
     advanced: {
+      useSecureCookies: env.isProd,
       defaultCookieAttributes: {
-        sameSite: env.isProd ? "none" : "lax",
+        sameSite: "lax",
         secure: env.isProd,
         httpOnly: true,
       },
