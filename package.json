@@ -1,0 +1,30 @@
+{
+  "name": "bechedaw-server",
+  "version": "1.0.0",
+  "description": "Bechedaw.com Community Buy & Sell Marketplace Backend API",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node src/seed/seed.js"
+  },
+  "dependencies": {
+    "@better-auth/mongo-adapter": "^1.7.31",
+    "@google/genai": "^3.12.0",
+    "better-auth": "^1.7.31",
+    "cloudinary": "^2.7.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "jose": "^6.0.10",
+    "mongodb": "^6.16.0",
+    "mongoose": "^8.13.2",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.2",
+    "stripe": "^18.1.0",
+    "zod": "^4.0.0"
+  }
+}
